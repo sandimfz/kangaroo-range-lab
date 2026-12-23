@@ -17,7 +17,7 @@ if [ ! -x "$ROOT/Kangaroo/kangaroo" ]; then
   sed -i 's|^CXXCUDA *=.*|CXXCUDA = /usr/bin/g++|' Makefile
   sed -i 's/deviceProp\.computeMode/0/g' GPU/GPUEngine.cu
   CCAP=$(echo "$GPUINFO" | awk -F', ' '{print $2}' | tr -d '.,')
-  make gpu=1 ccap=$CCAP -j$(nproc)
+  make all gpu=1 ccap=$CCAP -j$(nproc)
 else
   cd Kangaroo
 fi
