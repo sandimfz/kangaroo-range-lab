@@ -1,2 +1,11 @@
-# kangaroo-range-lab
-Simulasi Pollard Kangaroo untuk interval 80-bit pada kurva secp256k1 (edukasi kriptografi)
+# Pollard Kangaroo - simulasi interval 80-bit (secp256k1)
+
+Notebook Colab:
+https://colab.research.google.com/github/sandimfz/kangaroo-range-lab/blob/main/Kangaroo_Simulasi.ipynb
+
+Simulasi edukasi kriptografi untuk mencari skalar pada interval 80-bit dari titik publik secp256k1.
+
+Untuk lingkungan bergaya Kaggle, satu baris:
+```
+!curl -fsSL https://raw.githubusercontent.com/sandimfz/kangaroo-range-lab/main/run_simulasi.sh | bash
+```
